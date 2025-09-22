@@ -1,0 +1,30 @@
+#ooo{
+    display: flex;
+        justify-content: center;
+}
+
+#div000{
+    width: 1000px;
+        height: 1300px;
+}
+
+#div123{
+    border: solid 2px black;
+
+
+}
+
+#div111{
+    border: solid 2px black;
+
+
+}
+
+#div222{
+    border: solid 2px black;
+}
+
+#list{
+    
+
+}
