@@ -1,11 +1,13 @@
 #ooo{
     display: flex;
         justify-content: center;
+            
 }
 
 #div000{
     width: 1000px;
-        height: 1300px;
+        height: 730px;
+            margin-top: 50px;
 }
 
 #div123{
@@ -19,10 +21,12 @@
 #div111{
     border: solid 2px black;
         height: 40px;
-            text-align: center;
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+            display: flex;
+                justify-content: center;
+                    align-items: center;
+                        font-size: 25px;
 
-        
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
 
 
 }
@@ -37,13 +41,111 @@
 
 }
 
+#list111{
+     list-style: none;
+        font-size: 22px;
+            margin-right: 210px;
+
+
+}
+
 .list123{
      list-style: none;
-        margin-left: 30px ;
+        margin-left: 70px ;
+            font-size: 22px;
 
 }
 
 #div333{
-    margin-top: 100px;
+    margin-top: px;
+        display: flex;
+
+}
+
+#div345{
+    border: solid 2px black;
+        width: 280px;
+            height: 420px;
+
+
+}
+
+#divaaa{
+     border: solid 2px black;
+        width: 200px;
+            height: 182px;
+                margin-top: 20px;
+                    margin-left: 20px;
+
+
+
+}
+
+#divbbb{
+    border: solid 2px black;
+        width: 260px;
+            height: 182px;
+                margin: 10px;
+                    margin-top: 20px;
+                   
+
+
+}
+
+
+
+#divl1{
+    border: solid 2px black;
+        width: 200px;
+            height: 182px;
+                margin-top: 10px;
+                    margin-left: 20px;
+
+}
+
+#divl2{
+    border: solid 2px black;
+        width: 260px;
+            height: 182px;
+             margin-top: 10px;
+                    margin-left: 10px;
+
+}
+
+
+
+
+
+#divl3{
+    border: solid 2px black;
+        width: 260px;
+            height: 200px;
+                
+                    
+
+
+}
+
+#divccc{
+    border: solid 2px black;
+        width: 260px;
+            height: 182px;
+                margin: px;
+                    margin-top: 20px;
+                    margin-bottom: 0px;
+
+
+}
+
+#div666{
+    border: solid 2px black;
+        width: 100%;
+            margin-top: 20px;
+                height: 130px;
+                    font-size: 25px;
+                        display: flex;
+                            justify-content: center;
+                                align-items: center;
+
 
 }
